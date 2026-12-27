@@ -1,0 +1,226 @@
+95 recordings | events {'normal': 50, 'anomaly': 45}
+1/95 turbine A10 recording 10  3 s
+2/95 turbine A10 recording 17  3 s
+3/95 turbine A21 recording 13  3 s
+4/95 turbine A21 recording 22  3 s
+5/95 turbine A0 recording 0  3 s
+6/95 turbine A13 recording 14  3 s
+7/95 turbine A0 recording 24  4 s
+8/95 turbine A11 recording 25  4 s
+9/95 turbine A0 recording 26  4 s
+10/95 turbine A10 recording 3  4 s
+11/95 turbine A10 recording 40  4 s
+12/95 turbine A13 recording 38  4 s
+13/95 turbine A10 recording 42  5 s
+14/95 turbine A0 recording 71  5 s
+15/95 turbine A13 recording 45  5 s
+16/95 turbine A21 recording 51  6 s
+17/95 turbine A11 recording 68  6 s
+18/95 turbine A11 recording 69  6 s
+19/95 turbine A0 recording 73  6 s
+20/95 turbine A21 recording 72  6 s
+21/95 turbine A13 recording 84  6 s
+22/95 turbine A11 recording 92  7 s
+23/95 turbine B11 recording 19  8 s
+24/95 turbine B13 recording 2  8 s
+25/95 turbine B0 recording 21  8 s
+26/95 turbine B6 recording 23  8 s
+27/95 turbine B7 recording 27  8 s
+28/95 turbine B14 recording 34  9 s
+29/95 turbine B14 recording 52  10 s
+30/95 turbine B11 recording 74  10 s
+31/95 turbine B6 recording 53  10 s
+32/95 turbine B12 recording 77  10 s
+33/95 turbine B13 recording 7  10 s
+34/95 turbine B5 recording 82  11 s
+35/95 turbine B7 recording 87  12 s
+36/95 turbine B12 recording 86  12 s
+37/95 turbine B2 recording 83  12 s
+38/95 turbine C53 recording 1  16 s
+39/95 turbine C43 recording 11  16 s
+40/95 turbine C53 recording 16  18 s
+41/95 turbine C2 recording 12  18 s
+42/95 turbine C12 recording 15  18 s
+43/95 turbine C34 recording 18  19 s
+44/95 turbine C52 recording 28  23 s
+45/95 turbine C53 recording 20  23 s
+46/95 turbine C13 recording 29  24 s
+47/95 turbine C16 recording 30  25 s
+48/95 turbine C35 recording 31  25 s
+49/95 turbine C42 recording 32  26 s
+50/95 turbine C53 recording 35  29 s
+51/95 turbine C43 recording 33  30 s
+52/95 turbine C2 recording 36  30 s
+53/95 turbine C23 recording 37  31 s
+54/95 turbine C52 recording 39  32 s
+55/95 turbine C34 recording 4  33 s
+56/95 turbine C33 recording 41  35 s
+57/95 turbine C52 recording 43  36 s
+58/95 turbine C44 recording 44  37 s
+59/95 turbine C16 recording 46  38 s
+60/95 turbine C21 recording 47  38 s
+61/95 turbine C35 recording 48  40 s
+62/95 turbine C33 recording 49  42 s
+63/95 turbine C32 recording 5  43 s
+64/95 turbine C12 recording 50  43 s
+65/95 turbine C52 recording 54  44 s
+66/95 turbine C50 recording 55  45 s
+67/95 turbine C34 recording 56  46 s
+68/95 turbine C55 recording 57  48 s
+69/95 turbine C32 recording 59  50 s
+70/95 turbine C35 recording 58  50 s
+71/95 turbine C38 recording 6  51 s
+72/95 turbine C53 recording 60  52 s
+73/95 turbine C43 recording 61  53 s
+74/95 turbine C21 recording 62  55 s
+75/95 turbine C56 recording 63  57 s
+76/95 turbine C15 recording 64  57 s
+77/95 turbine C16 recording 65  58 s
+78/95 turbine C12 recording 66  59 s
+79/95 turbine C35 recording 67  61 s
+80/95 turbine C53 recording 76  62 s
+81/95 turbine C23 recording 70  62 s
+82/95 turbine C44 recording 75  64 s
+83/95 turbine C15 recording 78  64 s
+84/95 turbine C16 recording 79  65 s
+85/95 turbine C50 recording 8  66 s
+86/95 turbine C23 recording 80  68 s
+87/95 turbine C38 recording 81  69 s
+88/95 turbine C14 recording 85  70 s
+89/95 turbine C55 recording 88  71 s
+90/95 turbine C5 recording 89  71 s
+91/95 turbine C55 recording 9  72 s
+92/95 turbine C56 recording 90  75 s
+93/95 turbine C42 recording 91  75 s
+94/95 turbine C43 recording 93  76 s
+95/95 turbine C34 recording 94  77 s
+
+EXTRA (information): events, AUC does not depend on the 25% rule; 95% intervals
+       model    policy   AUC net_minus_fixed14 AUC_minus_fixed14
+ridge180_all    fixed1 0.517     [-0.26, 0.09]    [-0.24, -0.04]
+ridge180_all   fixed14 0.652      [0.00, 0.00]      [0.00, 0.00]
+ridge180_all   growing 0.627     [-0.27, 0.12]     [-0.14, 0.09]
+ridge180_all rolling28 0.633     [-0.26, 0.13]     [-0.15, 0.11]
+ auto180_all    fixed1 0.540     [-0.30, 0.14]     [-0.19, 0.06]
+ auto180_all   fixed14 0.608      [0.00, 0.00]      [0.00, 0.00]
+ auto180_all   growing 0.614     [-0.22, 0.16]     [-0.09, 0.11]
+ auto180_all rolling28 0.594     [-0.19, 0.23]     [-0.13, 0.12]
+
+events found by farm, ridge180_all
+                       sum              count       
+kind           false finds faults false finds faults
+policy    farm                                      
+fixed1    A              2      7          10     12
+          B              7      6           9      6
+          C             29     25          31     27
+fixed14   A              2      3          10     12
+          B              1      5           9      6
+          C             23     23          31     27
+growing   A              0      1          10     12
+          B              0      2           9      6
+          C             11     11          31     27
+rolling28 A              0      1          10     12
+          B              0      2           9      6
+          C             12     12          31     27
+
+old means by farm, false alarms
+hours                24     168    336    672
+model        farm                            
+ridge60_max  A     0.048  0.023  0.020  0.015
+             B     0.122  0.052  0.045  0.039
+             C     0.225  0.127  0.100  0.080
+ridge180_max A     0.029  0.020  0.018  0.018
+             B     0.099  0.036  0.023  0.018
+             C     0.246  0.211  0.181  0.161
+ridge180_top A     0.029  0.020  0.018  0.018
+             B     0.059  0.025  0.017  0.015
+             C     0.178  0.135  0.123  0.110
+ridge180_all A     0.030  0.020  0.018  0.020
+             B     0.104  0.038  0.024  0.022
+             C     0.265  0.216  0.180  0.156
+auto180_all  A     0.042  0.027  0.022  0.017
+             B     0.095  0.043  0.027  0.022
+             C     0.177  0.130  0.095  0.070
+
+old means by farm, reliable
+hours                24     168    336    672
+model        farm                            
+ridge60_max  A     0.537  0.657  0.686  0.756
+             B     0.344  0.517  0.578  0.667
+             C     0.232  0.414  0.531  0.562
+ridge180_max A     0.563  0.740  0.702  0.716
+             B     0.400  0.567  0.650  0.711
+             C     0.260  0.326  0.381  0.509
+ridge180_top A     0.566  0.725  0.691  0.711
+             B     0.467  0.656  0.806  0.767
+             C     0.327  0.393  0.444  0.522
+ridge180_all A     0.550  0.686  0.742  0.731
+             B     0.433  0.556  0.678  0.650
+             C     0.219  0.301  0.342  0.453
+auto180_all  A     0.473  0.549  0.629  0.757
+             B     0.356  0.439  0.578  0.589
+             C     0.306  0.406  0.481  0.603
+
+
+used 95 recordings, 36 turbines
+
+TEST A: FALSE ALARMS in the next 672 h, by hours of normal data (target 0.01)
+hours               24     168    336    672
+ridge60_max  new  0.307  0.141  0.106  0.068
+             old  0.175  0.094  0.075  0.061
+ridge180_max new  0.248  0.154  0.121  0.098
+             old  0.179  0.141  0.119  0.106
+ridge180_top new  0.165  0.094  0.082  0.074
+             old  0.128  0.091  0.082  0.073
+ridge180_all new  0.335  0.176  0.137  0.105
+             old  0.192  0.144  0.119  0.103
+auto180_all  new  0.271  0.126  0.084  0.058
+             old  0.137  0.094  0.068  0.051
+
+TEST A: SHARE OF RELIABLE LIMITS
+hours               24     168    336    672
+ridge60_max  new  0.228  0.407  0.517  0.594
+             old  0.303  0.474  0.564  0.615
+ridge180_max new  0.289  0.411  0.475  0.582
+             old  0.337  0.444  0.493  0.588
+ridge180_top new  0.343  0.492  0.571  0.605
+             old  0.395  0.505  0.568  0.610
+ridge180_all new  0.227  0.350  0.448  0.527
+             old  0.319  0.418  0.482  0.541
+auto180_all  new  0.229  0.352  0.469  0.578
+             old  0.341  0.434  0.526  0.621
+
+TEST A BY FARM, new means, false alarms
+hours                24     168    336    672
+model        farm                            
+ridge60_max  A     0.062  0.030  0.024  0.017
+             B     0.210  0.061  0.035  0.019
+             C     0.402  0.199  0.153  0.099
+ridge180_max A     0.036  0.021  0.019  0.019
+             B     0.170  0.044  0.025  0.018
+             C     0.327  0.229  0.183  0.149
+ridge180_top A     0.035  0.020  0.019  0.018
+             B     0.106  0.027  0.018  0.015
+             C     0.218  0.139  0.122  0.110
+ridge180_all A     0.050  0.022  0.019  0.019
+             B     0.237  0.054  0.028  0.023
+             C     0.440  0.260  0.208  0.158
+auto180_all  A     0.057  0.028  0.023  0.017
+             B     0.182  0.052  0.029  0.022
+             C     0.356  0.179  0.120  0.083
+
+TEST B: false alarms and reliable share over days 15 to 70; events found ({'false finds': 50, 'faults': 45})
+                        false_alarm     ok  false finds  faults  difference
+ridge180_all fixed1           0.487  0.150         0.76   0.844       0.084
+             fixed14          0.207  0.370         0.52   0.689       0.169
+             growing          0.032  0.516         0.22   0.311       0.091
+             rolling28        0.030  0.493         0.24   0.333       0.093
+auto180_all  fixed1           0.386  0.168         0.76   0.800       0.040
+             fixed14          0.126  0.372         0.48   0.600       0.120
+             growing          0.023  0.582         0.18   0.267       0.087
+             rolling28        0.023  0.537         0.22   0.356       0.136
+
+A1 and A2 hold for 10 of 10 variants
+TEST A: UNRELIABLE LIMITS ARE ROBUST
+TEST B: RENEWING THE LIMIT HELPS (growing, rolling28)
+total time 1.3 min

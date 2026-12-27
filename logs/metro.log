@@ -1,0 +1,72 @@
+50395 five-minute values | training 591 h | normal evaluation 3255 h | excluded around leaks 354 h
+done ewma 1  2 s
+done ewma 0.5  2 s
+done ewma 0.2  2 s
+done ewma 0.1  2 s
+done ewma 0.05  3 s
+done ewma 0.02  3 s
+done cusum  3 s
+done pca  3 s
+done autoencoder  9 s
+
+FALSE ALARMS in the next 672 operating hours, by hours of normal data (target 0.01)
+hours          6      24     96     168    336
+detector                                      
+ewma 1       0.122  0.078  0.059  0.059  0.031
+ewma 0.5     0.148  0.088  0.064  0.062  0.037
+ewma 0.2     0.313  0.140  0.071  0.069  0.038
+ewma 0.1     0.530  0.228  0.080  0.078  0.039
+ewma 0.05    0.737  0.355  0.109  0.093  0.040
+ewma 0.02    0.937  0.542  0.200  0.131  0.047
+cusum        0.983  0.948  0.904  0.900  0.848
+pca          0.275  0.219  0.194  0.203  0.158
+autoencoder  0.652  0.410  0.254  0.217  0.120
+
+SHARE OF DRAWS WITH FALSE ALARMS <= 2%
+hours          6      24     96     168    336
+detector                                      
+ewma 1       0.075  0.125  0.200  0.225  0.400
+ewma 0.5     0.025  0.075  0.175  0.225  0.375
+ewma 0.2     0.000  0.050  0.125  0.150  0.375
+ewma 0.1     0.000  0.025  0.125  0.150  0.375
+ewma 0.05    0.000  0.000  0.100  0.125  0.375
+ewma 0.02    0.000  0.000  0.075  0.175  0.375
+cusum        0.000  0.000  0.000  0.000  0.000
+pca          0.050  0.100  0.175  0.150  0.225
+autoencoder  0.000  0.000  0.125  0.200  0.375
+
+FALSE ALARMS from 288 scores (means known)
+way          one_day  random
+detector                    
+ewma 1         0.073   0.007
+ewma 0.5       0.081   0.007
+ewma 0.2       0.090   0.008
+ewma 0.1       0.115   0.008
+ewma 0.05      0.162   0.007
+ewma 0.02      0.274   0.007
+cusum          0.990   0.008
+pca            0.191   0.007
+autoencoder    0.254   0.006
+
+INFORMATION ONLY: share of each reported air leak above the limit
+leak             1      2      3      4
+detector                               
+ewma 1       0.969  0.000  0.997  0.537
+ewma 0.5     0.979  0.000  0.998  0.537
+ewma 0.2     0.955  0.000  0.997  0.481
+ewma 0.1     0.913  0.000  0.997  0.463
+ewma 0.05    0.839  0.000  0.995  0.352
+ewma 0.02    0.692  0.000  0.988  0.241
+cusum        0.832  0.000  0.925  0.148
+pca          0.920  0.000  0.012  0.315
+autoencoder  0.196  0.304  0.939  0.611
+
+R1 yes   false alarms, weight 0.1, 24 h: 22.8%
+R2 yes   reliable limits, weight 0.1, 168 h: 15%
+R3 yes   rank correlation of memory and false alarms: 1.00
+R4 yes   reliable limits with 168 h: longest memory 18%, no memory 22%
+R5 yes   false alarms, no memory, 24 h: 7.8%
+
+MAIN MESSAGE: CONFIRMED
+MEMORY IDEA: CONFIRMED
+total time 0.2 min

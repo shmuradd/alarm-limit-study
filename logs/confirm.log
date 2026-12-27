@@ -1,0 +1,66 @@
+faults per mode: 1: 25 (missing []), 4: 25 (missing []), 5: 25 (missing []), 6: 25 (missing [])
+50 channels | 40 draws | 767 normal runs to draw from per mode | device cuda
+done raw       seed 11  80 s
+done raw       seed 22  80 s
+done raw       seed 33  80 s
+done raw       seed 44  80 s
+done raw       seed 55  80 s
+
+REFERENCE (means and 1% limit from all normal runs)
+      detection  false_alarm  hours_between_independent_scores
+mode                                                          
+4         0.373        0.009                             4.879
+5         0.417        0.006                             5.778
+6         0.241        0.011                             4.041
+
+BY HOURS OF NORMAL DATA
+            false_alarm  share_ok  detection  perfect_limit
+mode hours                                                 
+4    6            0.586     0.015      0.937          0.402
+     12           0.322     0.065      0.817          0.389
+     24           0.134     0.200      0.645          0.384
+     48           0.046     0.445      0.494          0.387
+     96           0.026     0.565      0.451          0.388
+     168          0.018     0.680      0.420          0.385
+     336          0.014     0.790      0.401          0.385
+5    6            0.522     0.000      0.915          0.500
+     12           0.338     0.030      0.862          0.481
+     24           0.198     0.110      0.761          0.463
+     48           0.089     0.290      0.641          0.466
+     96           0.040     0.505      0.546          0.473
+     168          0.020     0.690      0.483          0.477
+     336          0.011     0.860      0.447          0.477
+6    6            0.418     0.010      0.817          0.336
+     12           0.207     0.095      0.588          0.290
+     24           0.101     0.245      0.462          0.278
+     48           0.033     0.480      0.333          0.265
+     96           0.019     0.645      0.289          0.261
+     168          0.017     0.720      0.279          0.257
+     336          0.013     0.885      0.259          0.252
+
+FALSE ALARMS, 417 scores each
+way   first   last  pieces  singles
+mode                               
+4     0.082  0.075   0.026    0.009
+5     0.101  0.097   0.020    0.006
+6     0.054  0.070   0.023    0.009
+
+PREDICTIONS
+mode 4
+  P1 yes  detection after 6 h is 105% of that after 336 h
+  P2 yes  false alarms with 24 h of data: 13.4%
+  P3 yes  draws at or below 2% false alarms with 7 days: 68%
+  P4 yes  one run 8.2%, random runs and times 0.9%
+mode 5
+  P1 yes  detection after 6 h is 105% of that after 336 h
+  P2 yes  false alarms with 24 h of data: 19.8%
+  P3 yes  draws at or below 2% false alarms with 7 days: 69%
+  P4 yes  one run 10.1%, random runs and times 0.6%
+mode 6
+  P1 yes  detection after 6 h is 134% of that after 336 h
+  P2 yes  false alarms with 24 h of data: 10.1%
+  P3 yes  draws at or below 2% false alarms with 7 days: 72%
+  P4 yes  one run 5.4%, random runs and times 0.9%
+
+VERDICT: CONFIRMED
+total time 6.7 min

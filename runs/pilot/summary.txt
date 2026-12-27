@@ -1,0 +1,37 @@
+MEAN OVER SEEDS
+                                detection  alarm100    auc
+test      situation input                                 
+mode 1    same mode detrended       0.743     0.868  0.894
+                    innovation      0.862     0.894  0.951
+                    raw             0.872     0.894  0.951
+new modes cold      detrended       0.626     0.723  0.867
+                    innovation      0.160     0.310  0.469
+                    raw             0.179     0.314  0.500
+          recentred detrended       0.626     0.723  0.867
+                    innovation      0.660     0.704  0.908
+                    raw             0.707     0.758  0.911
+
+FALSE ALARMS (target 0.01)
+                           false_alarm  run_false_alarm  false_alarm_mode1_threshold
+mode situation input                                                                
+1    same mode detrended         0.010            0.034                          NaN
+               innovation        0.010            0.061                          NaN
+               raw               0.009            0.035                          NaN
+2    cold      detrended         0.012            0.062                        0.067
+               innovation        0.010            0.051                        0.800
+               raw               0.010            0.047                        0.557
+     recentred detrended         0.012            0.062                        0.067
+               innovation        0.009            0.044                        0.018
+               raw               0.011            0.056                        0.037
+3    cold      detrended         0.009            0.033                        0.209
+               innovation        0.010            0.045                        1.000
+               raw               0.010            0.052                        1.000
+     recentred detrended         0.009            0.033                        0.209
+               innovation        0.008            0.036                        0.202
+               raw               0.009            0.044                        0.264
+
+cold       innovation - raw = -0.020  per seed [-0.085, 0.116, -0.099, -0.02, -0.011]   innovation - detrended = -0.466
+recentred  innovation - raw = -0.047  per seed [-0.016, -0.171, -0.051, 0.014, -0.012]   innovation - detrended = +0.034
+
+DECISION BY THE RULE: STOP
+total time 3.6 min
