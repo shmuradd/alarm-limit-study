@@ -1,0 +1,80 @@
+reproduces stored 14 3500 1.1102230246251565e-16 1.1102230246251565e-16
+reproduces stored 28 3500 1.1102230246251565e-16 1.1102230246251565e-16
+CARE 20 best,  14d
+   plain: FA 7.4 ok 59.6 diff +0.0 [0. 0.]
+   upper: FA 6.1 ok 70.7 diff +11.2 [ 8.  14.3]
+   slide: FA 2.2 ok 65.1 diff +5.5 [ 0.1 10.2]
+   | upper/plain height 1.09 | kept/reset height: passed 1.034 (share higher 74%), failed 0.813
+CARE 20 best,  28d
+   plain: FA 7.6 ok 63.8 diff +0.0 [0. 0.]
+   upper: FA 6.4 ok 74.4 diff +10.6 [ 8.3 13.1]
+   slide: FA 2.3 ok 69.1 diff +5.3 [2.  8.5]
+   | upper/plain height 1.09 | kept/reset height: passed 1.018 (share higher 70%), failed 0.805
+CARE first st  14d
+   plain: FA 10.2 ok 52.0 diff +0.0 [0. 0.]
+   upper: FA 8.9 ok 61.4 diff +9.4 [ 6.4 12.6]
+   slide: FA 3.2 ok 48.2 diff -3.8 [-8.8  1.8]
+   | upper/plain height 1.05 | kept/reset height: passed 1.002 (share higher 51%), failed 0.792
+CARE first st  28d
+   plain: FA 8.5 ok 62.7 diff +0.0 [0. 0.]
+   upper: FA 7.2 ok 71.4 diff +8.6 [ 6.4 11.1]
+   slide: FA 2.9 ok 64.5 diff +1.8 [-2.2  5.9]
+   | upper/plain height 1.05 | kept/reset height: passed 0.999 (share higher 49%), failed 0.846
+fresh 20 best,  14d
+   plain: FA 2.3 ok 65.6 diff +0.0 [0. 0.]
+   upper: FA 1.5 ok 79.6 diff +14.0 [12.1 16.1]
+   slide: FA 1.6 ok 74.6 diff +9.0 [ 6.1 11.9]
+   | upper/plain height 1.07 | kept/reset height: passed 1.025 (share higher 77%), failed 0.867
+fresh 20 best,  28d
+   plain: FA 1.7 ok 74.4 diff +0.0 [0. 0.]
+   upper: FA 1.1 ok 85.5 diff +11.1 [ 9.4 12.9]
+   slide: FA 1.4 ok 81.5 diff +7.1 [ 4.4 10. ]
+   | upper/plain height 1.07 | kept/reset height: passed 1.016 (share higher 72%), failed 0.892
+fresh 20 best,  56d
+   plain: FA 1.5 ok 78.0 diff +0.0 [0. 0.]
+   upper: FA 1.0 ok 86.4 diff +8.4 [ 6.2 10.6]
+   slide: FA 1.3 ok 80.5 diff +2.5 [0.4 4.6]
+   | upper/plain height 1.06 | kept/reset height: passed 1.012 (share higher 66%), failed 0.900
+fresh 20 best, 365d
+   plain: FA 1.6 ok 81.1 diff +0.0 [0. 0.]
+   upper: FA 1.2 ok 86.9 diff +5.8 [3.8 7.9]
+   | upper/plain height 1.04 | kept/reset height: passed 1.005 (share higher 60%), failed 0.896
+fresh first st  14d
+   plain: FA 3.0 ok 61.9 diff +0.0 [0. 0.]
+   upper: FA 2.0 ok 77.2 diff +15.4 [13.1 17.4]
+   slide: FA 1.9 ok 68.2 diff +6.4 [ 2.1 10.1]
+   | upper/plain height 1.12 | kept/reset height: passed 1.034 (share higher 63%), failed 0.812
+fresh first st  28d
+   plain: FA 2.1 ok 71.9 diff +0.0 [0. 0.]
+   upper: FA 1.4 ok 84.8 diff +12.9 [10.5 15.5]
+   slide: FA 1.5 ok 79.1 diff +7.2 [ 4.6 10.2]
+   | upper/plain height 1.13 | kept/reset height: passed 1.036 (share higher 66%), failed 0.846
+fresh first st  56d
+   plain: FA 1.9 ok 76.4 diff +0.0 [0. 0.]
+   upper: FA 1.3 ok 86.6 diff +10.2 [ 7.8 13. ]
+   slide: FA 1.4 ok 81.2 diff +4.9 [2.4 7.5]
+   | upper/plain height 1.11 | kept/reset height: passed 1.023 (share higher 62%), failed 0.864
+fresh first st 365d
+   plain: FA 1.9 ok 80.8 diff +0.0 [0. 0.]
+   upper: FA 1.5 ok 87.4 diff +6.6 [4.8 8.8]
+   | upper/plain height 1.06 | kept/reset height: passed 1.006 (share higher 56%), failed 0.829
+
+THRESHOLDS fresh first study: reliable % by days (1, 7, 14, 28, 56, 112, 182, 365)
+0.005 1.5 [18.9 43.1 52.9 63.9 67.6 70.  69.4 72.8] G1 True G2 True
+0.005 2 [21.  49.1 61.5 72.4 75.8 78.4 79.  78.9] G1 True G2 True
+0.005 3 [26.4 58.2 71.4 80.6 84.5 88.1 88.5 88.9] G1 True G2 True
+0.005 5 [32.2 70.4 82.2 88.9 90.9 94.5 94.1 93.6] G1 True G2 False
+0.01 1.5 [26.4 44.4 53.8 62.7 68.5 69.5 70.6 73.8] G1 True G2 True
+0.01 2 [29.4 52.  61.9 71.9 76.4 78.  79.6 80.8] G1 True G2 True
+0.01 3 [34.8 63.5 73.9 82.4 84.6 87.9 88.5 89.1] G1 True G2 True
+0.01 5 [42.4 74.4 87.1 91.9 93.6 94.9 94.9 94.6] G1 True G2 False
+0.05 1.5 [16.8 37.4 51.  60.2 65.9 70.  70.6 72.4] G1 True G2 True
+0.05 2 [22.4 50.1 65.1 73.6 78.4 81.6 81.4 82.2] G1 True G2 True
+0.05 3 [30.4 69.5 82.4 87.2 90.9 91.5 92.2 91.2] G1 True G2 False
+0.05 5 [46.9 87.5 93.5 96.1 97.5 96.5 95.8 95.5] G1 True G2 False
+
+FAULTS found if peak day >= 25%
+{('A', 'anomaly'): 12, ('A', 'normal'): 10, ('B', 'anomaly'): 6, ('B', 'normal'): 9, ('C', 'anomaly'): 27, ('C', 'normal'): 31}
+plain found 56% of 45  false finds 30% of 50  AUC 0.67
+upper found 53% of 45  false finds 22% of 50  AUC 0.67
+sliding found 33% of 45  false finds 18% of 50  AUC 0.59
