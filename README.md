@@ -49,6 +49,7 @@ The stored results can be checked without any download:
 ```
 python analysis/check_numbers.py
 python analysis/check_differences.py
+python analysis/check_last_tests.py
 ```
 
 ### The last four scripts
