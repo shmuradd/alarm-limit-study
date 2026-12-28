@@ -29,6 +29,10 @@ A fault detector raises an alarm when a score passes a limit. We measured how of
 | `wind2.py`, `wind3.py` | CARE to Compare | Better detectors and daily renewal; `make_wind3.py` creates `wind3.py`, which corrects the scoring of 11 faults |
 | `ready.py` | CARE to Compare | Hold-out check |
 | `farms.py`, `fresh.py` | Kelmarsh, Penmanshiel | Download and confirmation on 20 further turbines |
+| `checked.py` | All 56 turbines | Hold-out check that judges the checked limit itself |
+| `review_checks.py` | All 56 turbines | Scores from past data only, and the rule "keep if passed, set again if failed" |
+| `ceiling_loo.py` | All 56 turbines | Best fixed limit, set from all other data of a turbine |
+| `rules.py` | All 56 turbines | Upper confidence bound, daily renewal, other thresholds and height of the limits |
 
 ## How to run
 
@@ -47,6 +51,20 @@ python analysis/check_numbers.py
 python analysis/check_differences.py
 ```
 
+### The last four scripts
+
+They need `data/care/care.zip` (CARE to Compare) and the Kelmarsh and Penmanshiel archives in `data/farms`, both under `$KF_ROOT`. Run them in this order, because `checked.py` fills `data/cache`:
+
+```
+mkdir -p data/cache
+python code/checked.py --care data/care/care.zip --farms data/farms --cache data/cache --stored runs --out runs/checked
+python code/review_checks.py
+python code/ceiling_loo.py
+python code/rules.py
+```
+
+These tests were added when all other turbine results were known, so their data were not fresh. In `checked.py` and `rules.py` the predictions were fixed before the new values were calculated; `review_checks.py` and `ceiling_loo.py` are exploratory. After the runs, only file paths were changed in `review_checks.py`, `ceiling_loo.py` and `rules.py`. In `checked.py`, one line that merges the stored files was corrected before any result was shown.
+
 ## Data
 
 The raw data are not included. Please download them from the publishers and follow their licences.
@@ -60,6 +78,10 @@ The raw data are not included. Please download them from the publishers and foll
 | Kelmarsh | doi:10.5281/zenodo.16807551 |
 | Penmanshiel | doi:10.5281/zenodo.16807304 |
 
-## Known limitation
+## Note on the hold-out check
 
-The hold-out check in `ready.py` and `fresh.py` tests a limit from the first half of the record, while the limit that is judged comes from the whole record. This can hide part of the value of the check. See `exploratory/`.
+In `ready.py` and `fresh.py` the check tests a limit from the first half of the record, while the limit that is judged comes from the whole record. `checked.py` judges the checked limit itself.
+
+## Licence
+
+The code is under the MIT licence, see `LICENSE`. The raw data belong to their publishers and have their own licences.
